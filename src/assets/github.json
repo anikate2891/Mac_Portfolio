@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "image": "https://picsum.photos/400/300?random=1",
+        "title": "Task Manager App",
+        "description": "Simple task manager to add, edit and delete daily tasks.",
+        "tag": ["HTML", "CSS", "JavaScript"],
+        "repolink": "https://github.com/user/task-manager",
+        "demolink": "https://task-manager-demo.vercel.app"
+    },
+    {
+        "id": 2,
+        "image": "https://picsum.photos/400/300?random=2",
+        "title": "Notes App",
+        "description": "Create and organize notes with local storage support.",
+        "tag": ["HTML", "CSS", "JavaScript"],
+        "repolink": "https://github.com/user/notes-app",
+        "demolink": "https://notes-app-demo.vercel.app"
+    },
+    {
+        "id": 3,
+        "image": "https://picsum.photos/400/300?random=3",
+        "title": "Weather Dashboard",
+        "description": "Shows live weather using public API.",
+        "tag": ["JavaScript", "API", "CSS"],
+        "repolink": "https://github.com/user/weather-dashboard",
+        "demolink": "https://weather-dashboard-demo.vercel.app"
+    },
+    {
+        "id": 4,
+        "image": "https://picsum.photos/400/300?random=4",
+        "title": "Calculator",
+        "description": "Basic calculator for arithmetic operations.",
+        "tag": ["HTML", "CSS", "JavaScript"],
+        "repolink": "https://github.com/user/calculator",
+        "demolink": "https://calculator-demo.vercel.app"
+    },
+    {
+        "id": 5,
+        "image": "https://picsum.photos/400/300?random=5",
+        "title": "Portfolio Website",
+        "description": "Personal portfolio website to showcase projects.",
+        "tag": ["HTML", "CSS", "JavaScript"],
+        "repolink": "https://github.com/user/portfolio",
+        "demolink": "https://portfolio-demo.vercel.app"
+    },
+    {
+        "id": 6,
+        "image": "https://picsum.photos/400/300?random=6",
+        "title": "Blog Platform",
+        "description": "Simple blog platform with posts and comments.",
+        "tag": ["React", "CSS", "API"],
+        "repolink": "https://github.com/user/blog-platform",
+        "demolink": "https://blog-platform-demo.vercel.app"
+    },
+    {
+        "id": 7,
+        "image": "https://picsum.photos/400/300?random=7",
+        "title": "E-Commerce UI",
+        "description": "Frontend UI for an online store.",
+        "tag": ["React", "Tailwind", "JavaScript"],
+        "repolink": "https://github.com/user/ecommerce-ui",
+        "demolink": "https://ecommerce-ui-demo.vercel.app"
+    },
+    {
+        "id": 8,
+        "image": "https://picsum.photos/400/300?random=8",
+        "title": "Image Gallery",
+        "description": "Responsive gallery fetching images from API.",
+        "tag": ["JavaScript", "API", "CSS"],
+        "repolink": "https://github.com/user/image-gallery",
+        "demolink": "https://image-gallery-demo.vercel.app"
+    },
+    {
+        "id": 9,
+        "image": "https://picsum.photos/400/300?random=9",
+        "title": "Chat UI",
+        "description": "Modern chat interface design.",
+        "tag": ["React", "CSS"],
+        "repolink": "https://github.com/user/chat-ui",
+        "demolink": "https://chat-ui-demo.vercel.app"
+    },
+    {
+        "id": 10,
+        "image": "https://picsum.photos/400/300?random=10",
+        "title": "Kanban Board",
+        "description": "Drag and drop task management board.",
+        "tag": ["JavaScript", "HTML", "CSS"],
+        "repolink": "https://github.com/user/kanban-board",
+        "demolink": "https://kanban-board-demo.vercel.app"
+    },
+    {
+        "id": 11,
+        "image": "https://picsum.photos/400/300?random=11",
+        "title": "Music Player",
+        "description": "Simple web music player with playlist.",
+        "tag": ["JavaScript", "CSS"],
+        "repolink": "https://github.com/user/music-player",
+        "demolink": "https://music-player-demo.vercel.app"
+    },
+    {
+        "id": 12,
+        "image": "https://picsum.photos/400/300?random=12",
+        "title": "Movie Search App",
+        "description": "Search movies using external API.",
+        "tag": ["React", "API"],
+        "repolink": "https://github.com/user/movie-search",
+        "demolink": "https://movie-search-demo.vercel.app"
+    },
+    {
+        "id": 13,
+        "image": "https://picsum.photos/400/300?random=13",
+        "title": "Form Validator",
+        "description": "Client side form validation system.",
+        "tag": ["JavaScript", "HTML", "CSS"],
+        "repolink": "https://github.com/user/form-validator",
+        "demolink": "https://form-validator-demo.vercel.app"
+    },
+    {
+        "id": 14,
+        "image": "https://picsum.photos/400/300?random=14",
+        "title": "Dashboard UI",
+        "description": "Admin dashboard with charts and stats.",
+        "tag": ["React", "ChartJS"],
+        "repolink": "https://github.com/user/dashboard-ui",
+        "demolink": "https://dashboard-ui-demo.vercel.app"
+    },
+    {
+        "id": 15,
+        "image": "https://picsum.photos/400/300?random=15",
+        "title": "Recipe Finder",
+        "description": "Find recipes using ingredients search.",
+        "tag": ["JavaScript", "API"],
+        "repolink": "https://github.com/user/recipe-finder",
+        "demolink": "https://recipe-finder-demo.vercel.app"
+    },
+    {
+        "id": 16,
+        "image": "https://picsum.photos/400/300?random=16",
+        "title": "Markdown Editor",
+        "description": "Live markdown editor and preview.",
+        "tag": ["React", "JavaScript"],
+        "repolink": "https://github.com/user/markdown-editor",
+        "demolink": "https://markdown-editor-demo.vercel.app"
+    },
+    {
+        "id": 17,
+        "image": "https://picsum.photos/400/300?random=17",
+        "title": "URL Shortener UI",
+        "description": "Frontend interface for URL shortening service.",
+        "tag": ["React", "API"],
+        "repolink": "https://github.com/user/url-shortener",
+        "demolink": "https://url-shortener-demo.vercel.app"
+    },
+    {
+        "id": 18,
+        "image": "https://picsum.photos/400/300?random=18",
+        "title": "Expense Tracker",
+        "description": "Track daily income and expenses.",
+        "tag": ["JavaScript", "CSS"],
+        "repolink": "https://github.com/user/expense-tracker",
+        "demolink": "https://expense-tracker-demo.vercel.app"
+    },
+    {
+        "id": 19,
+        "image": "https://picsum.photos/400/300?random=19",
+        "title": "Landing Page",
+        "description": "Modern responsive product landing page.",
+        "tag": ["HTML", "CSS"],
+        "repolink": "https://github.com/user/landing-page",
+        "demolink": "https://landing-page-demo.vercel.app"
+    },
+    {
+        "id": 20,
+        "image": "https://picsum.photos/400/300?random=20",
+        "title": "Todo API App",
+        "description": "Todo app connected with REST API.",
+        "tag": ["React", "API", "JavaScript"],
+        "repolink": "https://github.com/user/todo-api-app",
+        "demolink": "https://todo-api-demo.vercel.app"
+    }
+]
